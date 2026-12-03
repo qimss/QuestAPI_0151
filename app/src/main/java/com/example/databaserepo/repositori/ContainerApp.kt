@@ -11,7 +11,7 @@ interface ContainerApp {
     val repositoryDataSiswa : RepositoryDataSiswa
 }
 class DefaultContainerApp : ContainerApp {
-    private val baseurl = "http://192.168.100.10/umyTI/"
+    private val baseurl = "http://192.168.102.191/umyTI/"
     private val retrofit: Retrofit = Retrofit.Builder()
         .baseUrl(baseurl)
         .addConverterFactory(
